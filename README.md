@@ -16,7 +16,7 @@ Aggiornato il 2026-12-02.
 |---|---|
 | Gare pubbliche aperte | **6.067** |
 | Nuove nelle ultime 24 ore | 599 |
-| Scadono entro 7 giorni | 2.260 |
+| Scadono entro 7 giorni | 2.261 |
 | Valore dichiarato (gare con importo) | 12,7 mld € |
 | Regione con più gare | Lombardia (1.155) |
 <!-- /OGGI -->
