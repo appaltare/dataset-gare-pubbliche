@@ -1,0 +1,377 @@
+{
+  "fonte": "Bollettino gare di Appaltare",
+  "url": "https://gare.appaltare.com/numeri",
+  "aggiornato": "2026-12-06T14:56:42.793014+00:00",
+  "gare_aperte": 7311,
+  "nuove_ultime_24_ore": 104,
+  "scadono_entro_7_giorni": 2928,
+  "gare_con_importo": 4242,
+  "valore_dichiarato_euro": 14917605298,
+  "valore_leggibile": "14,9 mld €",
+  "per_regione": [
+    {
+      "regione": "Lombardia",
+      "n": 1224,
+      "valore": 598935920.18
+    },
+    {
+      "regione": "Lazio",
+      "n": 708,
+      "valore": 2780885929.05
+    },
+    {
+      "regione": "Sardegna",
+      "n": 494,
+      "valore": 1565035395.11
+    },
+    {
+      "regione": "Campania",
+      "n": 489,
+      "valore": 595671453.54
+    },
+    {
+      "regione": "Puglia",
+      "n": 468,
+      "valore": 432144462.76
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "n": 453,
+      "valore": 3007122591.39
+    },
+    {
+      "regione": "Sicilia",
+      "n": 404,
+      "valore": 296350819.31
+    },
+    {
+      "regione": "Veneto",
+      "n": 366,
+      "valore": 776937220.02
+    },
+    {
+      "regione": "Piemonte",
+      "n": 353,
+      "valore": 2219030106.18
+    },
+    {
+      "regione": "Toscana",
+      "n": 333,
+      "valore": 555889274.05
+    },
+    {
+      "regione": "Valle d'Aosta",
+      "n": 300,
+      "valore": 20651327.99
+    },
+    {
+      "regione": "Calabria",
+      "n": 241,
+      "valore": 244348743.64
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "n": 196,
+      "valore": 601844412.4
+    },
+    {
+      "regione": "Abruzzo",
+      "n": 171,
+      "valore": 216587909.06
+    },
+    {
+      "regione": "Marche",
+      "n": 163,
+      "valore": 96795707.2
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "n": 152,
+      "valore": 233142931.46
+    },
+    {
+      "regione": "Liguria",
+      "n": 111,
+      "valore": 101991047.83
+    },
+    {
+      "regione": "Umbria",
+      "n": 94,
+      "valore": 73996220.21
+    },
+    {
+      "regione": "Basilicata",
+      "n": 52,
+      "valore": 178110850.44
+    },
+    {
+      "regione": "Molise",
+      "n": 45,
+      "valore": 18279898.05
+    }
+  ],
+  "per_settore": [
+    {
+      "settore": "non_rilevante",
+      "n": 4596,
+      "valore": 6524584925.98,
+      "nome": "Altre gare"
+    },
+    {
+      "settore": "lavori_edili",
+      "n": 704,
+      "valore": 2289707461.33,
+      "nome": "Lavori edili"
+    },
+    {
+      "settore": "forniture_sanitarie",
+      "n": 466,
+      "valore": 1292093716.67,
+      "nome": "Forniture sanitarie"
+    },
+    {
+      "settore": "rifiuti_igiene_ambientale",
+      "n": 457,
+      "valore": 503287567.99,
+      "nome": "Rifiuti e igiene ambientale"
+    },
+    {
+      "settore": "manutenzione_edifici",
+      "n": 180,
+      "valore": 149153424.98,
+      "nome": "Manutenzione edifici"
+    },
+    {
+      "settore": "verde_pubblico",
+      "n": 168,
+      "valore": 98852781.61,
+      "nome": "Verde pubblico"
+    },
+    {
+      "settore": "facility_management",
+      "n": 157,
+      "valore": 280123209.97,
+      "nome": "Facility management"
+    },
+    {
+      "settore": "pulizia_sanificazione",
+      "n": 97,
+      "valore": 1482551205.32,
+      "nome": "Pulizia e sanificazione"
+    },
+    {
+      "settore": "efficienza_energetica",
+      "n": 85,
+      "valore": 580031086,
+      "nome": "Efficienza energetica"
+    },
+    {
+      "settore": "altri_servizi",
+      "n": 73,
+      "valore": 24750275.99,
+      "nome": "Altri servizi"
+    },
+    {
+      "settore": "impianti_termici_hvac",
+      "n": 71,
+      "valore": 122154353.23,
+      "nome": "Impianti termici e climatizzazione"
+    },
+    {
+      "settore": "servizi_it",
+      "n": 70,
+      "valore": 1087418444.41,
+      "nome": "Servizi informatici"
+    },
+    {
+      "settore": "impianti_elettrici",
+      "n": 68,
+      "valore": 278639128.47,
+      "nome": "Impianti elettrici"
+    },
+    {
+      "settore": "antincendio",
+      "n": 51,
+      "valore": 44876613.59,
+      "nome": "Antincendio"
+    },
+    {
+      "settore": "vigilanza_portierato",
+      "n": 44,
+      "valore": 150666103.12,
+      "nome": "Vigilanza e portierato"
+    },
+    {
+      "settore": "ascensori",
+      "n": 24,
+      "valore": 8714998.93,
+      "nome": "Ascensori"
+    }
+  ],
+  "categorie_soa": [
+    {
+      "soa": "OG3",
+      "n": 155
+    },
+    {
+      "soa": "OG1",
+      "n": 140
+    },
+    {
+      "soa": "OG2",
+      "n": 52
+    },
+    {
+      "soa": "OS30",
+      "n": 44
+    },
+    {
+      "soa": "OG11",
+      "n": 42
+    },
+    {
+      "soa": "OG6",
+      "n": 37
+    },
+    {
+      "soa": "OS28",
+      "n": 36
+    },
+    {
+      "soa": "OS21",
+      "n": 34
+    },
+    {
+      "soa": "OG10",
+      "n": 30
+    },
+    {
+      "soa": "OS24",
+      "n": 27
+    },
+    {
+      "soa": "OS3",
+      "n": 25
+    },
+    {
+      "soa": "OS6",
+      "n": 18
+    },
+    {
+      "soa": "OS10",
+      "n": 15
+    },
+    {
+      "soa": "OS12-A",
+      "n": 15
+    },
+    {
+      "soa": "OS18-A",
+      "n": 13
+    },
+    {
+      "soa": "OG9",
+      "n": 12
+    },
+    {
+      "soa": "OG8",
+      "n": 12
+    },
+    {
+      "soa": "OG12",
+      "n": 12
+    },
+    {
+      "soa": "OG13",
+      "n": 9
+    },
+    {
+      "soa": "OS2-A",
+      "n": 9
+    },
+    {
+      "soa": "OS4",
+      "n": 8
+    },
+    {
+      "soa": "OS12-B",
+      "n": 8
+    },
+    {
+      "soa": "OS8",
+      "n": 8
+    },
+    {
+      "soa": "OS7",
+      "n": 7
+    },
+    {
+      "soa": "OS11",
+      "n": 5
+    },
+    {
+      "soa": "OS1",
+      "n": 4
+    },
+    {
+      "soa": "OS13",
+      "n": 4
+    },
+    {
+      "soa": "OS29",
+      "n": 4
+    },
+    {
+      "soa": "OS23",
+      "n": 3
+    },
+    {
+      "soa": "OS19",
+      "n": 3
+    },
+    {
+      "soa": "OS32",
+      "n": 2
+    },
+    {
+      "soa": "OS20-B",
+      "n": 2
+    },
+    {
+      "soa": "OS33",
+      "n": 2
+    },
+    {
+      "soa": "OG7",
+      "n": 1
+    },
+    {
+      "soa": "OS17",
+      "n": 1
+    },
+    {
+      "soa": "OS18-B",
+      "n": 1
+    },
+    {
+      "soa": "OS25",
+      "n": 1
+    },
+    {
+      "soa": "OS14",
+      "n": 1
+    },
+    {
+      "soa": "OS35",
+      "n": 1
+    },
+    {
+      "soa": "OS22",
+      "n": 1
+    },
+    {
+      "soa": "OS26",
+      "n": 1
+    }
+  ]
+}

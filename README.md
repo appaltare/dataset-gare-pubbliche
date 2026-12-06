@@ -10,15 +10,15 @@ e toglie i doppioni.
 ## Oggi
 
 <!-- OGGI -->
-Aggiornato il 2026-12-05.
+Aggiornato il 2026-12-06.
 
 | | |
 |---|---|
-| Gare pubbliche aperte | **7.260** |
-| Nuove nelle ultime 24 ore | 558 |
-| Scadono entro 7 giorni | 2.899 |
+| Gare pubbliche aperte | **7.311** |
+| Nuove nelle ultime 24 ore | 104 |
+| Scadono entro 7 giorni | 2.928 |
 | Valore dichiarato (gare con importo) | 14,9 mld € |
-| Regione con più gare | Lombardia (1.230) |
+| Regione con più gare | Lombardia (1.224) |
 <!-- /OGGI -->
 
 ## File
